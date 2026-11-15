@@ -35,14 +35,14 @@ result.sort()
 
 print("Merged and sorted list:", result)
 
-# Write a program that takes a string from the user and prints the number of spaces in the string.
+# Given a list, print all elements that appear more than once in the list.
 
-text = input("Enter a string: ")
+my_list = [1, 2, 3, 4, 2, 5, 3, 6, 1]
 
-count = 0
+repeated = []
 
-for i in text:
-    if i == " ":
-        count += 1
+for i in my_list:
+    if my_list.count(i) > 1 and i not in repeated:
+        repeated.append(i)
 
-print("Number of spaces:", count)
+print("Repeated elements:", repeated)
