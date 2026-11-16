@@ -46,3 +46,20 @@ for i in my_list:
         repeated.append(i)
 
 print("Repeated elements:", repeated)
+
+#Write a program to check whether two lists share no common elements 
+
+list1 = [1, 2, 3, 4, 5]
+list2 = [6, 7, 8, 9, 10]
+
+common = False
+
+for i in list1:
+    if i in list2:
+        common = True
+        break
+
+if common == False:
+    print("The two lists have no common elements.")
+else:
+    print("The two lists have common elements.")
