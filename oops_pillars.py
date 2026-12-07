@@ -1,3 +1,6 @@
+#ENCAPSULATION= Wrapping data and fucnction into a single unit.
+
+
 class BankAccount:
     def __init__(self, name, balance, id):
         self.name = name         #public attribute
@@ -24,4 +27,28 @@ print(acc1.get_balance())
 
 print(acc1._BankAccount__id) #accessing private attribute using name mangling   
 
+#INHERITANCE = reusing attributes and metthods from a parent (base) class.
 
+
+class Employee:                     #parent class           
+    start_time= "9:00 AM"
+    end_time= "5:00 PM"
+
+    def change_time(self, new_end_time):
+        self.end_time = new_end_time
+        
+class Teacher(Employee):              #child class 1
+    def __init__(self, subject):
+        self.subject= subject
+
+teacher1= Teacher("Maths")
+teacher1.change_time("6:00 PM")
+print(teacher1.subject, teacher1.start_time, teacher1.end_time)
+
+class AdminStaff(Employee):              #child class 2 
+    def __init__(self, role):
+        self.role= role
+
+AD1= AdminStaff("principal")
+AD1.change_time("7:00 PM")
+print(AD1.role, AD1.start_time, AD1.end_time)
